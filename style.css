@@ -1,0 +1,107 @@
+body {
+    background-color: #0a0a0a;
+color: white;
+margin-top: 20px;
+font-family: sans-serif;
+button {
+   cursor: pointer;
+}
+
+}
+.hero {
+    text-align:center;
+    padding-top: 148px;
+     background: linear-gradient(
+  to bottom,
+  #111827,
+  #0a0a0a 
+); 
+}
+h1 {
+    font-size: 48px;
+    line-height: 1.2;
+}
+p {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #888;
+    margin-top: 24px;
+}
+ ul {
+    display: flex;
+    list-style: none;
+    padding:0;
+    margin: 0;
+    gap: 20px;
+    align-items: center;
+
+
+ }
+    
+.left {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+ nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+ }
+
+.logo { 
+    font-size: 30px;
+}
+.right {
+    align-items:center;
+
+}
+.login {
+    margin-right: 50px;
+    background-color: black;
+    color: white;
+    block-size: 25px;
+    border: none;
+    padding: 10px; 
+    border-radius:5px;
+}
+.ask{
+    margin-right: 40px;
+    background-color: black;
+    color: white;
+    block-size: 25px;
+    border: none;
+    padding: 10px; 
+    border-radius:5px;
+    
+}
+.sign{
+    margin-right: 10px;
+    block-size: 25px;
+    border: none;
+    padding: 10px; 
+    border-radius:5px;
+}
+p {
+    margin-top: 10px;
+}
+.demo {
+    background-color: transparent;
+    color: white;
+    border: none;
+    padding: 10px; 
+    font-size: 15px;
+    border-radius:5px;
+
+}
+.deploy {
+    border: none;
+    padding: 10px; 
+    font-size: 15px;
+    border-radius:5px;
+    button {
+   cursor: pointer;
+}
+
+
+}
